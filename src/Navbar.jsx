@@ -1,12 +1,12 @@
 import React from 'react';
 
-import logoImg from "../public/logo.png"
+
 const NavBar = () => {
   return (
     <div className="navbar">
       <div className="navbar-start">
         <div className="flex items-center gap-1 font-bold text-xl">
-          <img className="w-10" src={logoImg} /> Ai Hub
+          <img className="w-10" src="/logo.png" /> Ai Hub
         </div>
       </div>
       <div className="navbar-center  hidden md:flex">
